@@ -35,5 +35,8 @@ try:
                 if result["text"]:
                     print("You said:", result["text"])
 
+                    with open("transcript.txt","a",encoding ="utf-8")as file:
+                        file.write(result["text"]+"\n")
+
 except KeyboardInterrupt:
     print("\nStopped listening.")
